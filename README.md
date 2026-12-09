@@ -2,7 +2,7 @@
 
 **Arquiteto Cloud & Software Sênior · Especialista .NET/C# · Azure · AWS · GCP · Python · Soluções de IA & LLM (RAG, Agentes)**
 
-📍 Barueri, São Paulo, Brasil · 20 anos em tecnologia · Aberto a oportunidades remotas (Brasil e Estados Unidos)
+📍 Barueri, São Paulo, Brasil · 20 anos em tecnologia · Aberto a oportunidades remotas (Brasil, Estados Unidos e LATAM)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-danielrafaelramos-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielrafaelramos/)
 
